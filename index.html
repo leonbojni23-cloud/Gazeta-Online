@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gazeta Ditore | Edicioni Online</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div class="masthead__top">
+      <div class="masthead__left">
+        <div class="paperTitle">GAZETA DITORE</div>
+        <div class="paperSub">
+          Edicioni Online • <span id="dateLine">—</span> • <span id="timeLine">—</span>
+        </div>
+      </div>
+
+      <div class="masthead__right">
+        <button id="themeBtn" class="btn">🌙 Dark/Light</button>
+        <button id="printBtn" class="btn btn--ghost">🖨️ Print</button>
+      </div>
+    </div>
+
+    <!-- NAV (si gazetë) -->
+    <nav class="paperNav" aria-label="Rubrikat">
+      <a href="#politike">Politikë</a>
+      <a href="#ekonomi">Ekonomi</a>
+      <a href="#sport">Sport</a>
+      <a href="#bote">Botë</a>
+      <a href="#kulture">Kulturë</a>
+      <a href="#teknologji">Teknologji</a>
+      <a href="#mot">Mot</a>
+      <a href="#rreth">Rreth meje</a>
+    </nav>
+
+    <!-- BREAKING -->
+    <div class="breaking">
+      <span class="breaking__label">BREAKING</span>
+      <div class="breaking__track">
+        <div class="breaking__marquee" id="breakingText">
+          🗞️ Lajmet e ditës në stil gazete letre • Rubrika të ndara • Tituj të shkurtër • Layout me kolona •
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+
+    <!-- FRONT PAGE -->
+    <section class="front reveal">
+      <div class="lead">
+        <div class="kicker">KRYELAJM</div>
+        <h1 class="headline">Zhvillimet kryesore të ditës, në një faqe të vetme</h1>
+        <p class="dek">
+          Kjo është një gazetë “si në letër”: kolona, rubrika dhe renditje e pastër.
+          Ti thjesht zëvendëson tekstet e artikujve me temat e ditës.
+        </p>
+        <div class="meta">
+          <span>📌 Edicioni: #1</span>
+          <span class="dot"></span>
+          <span>🗂️ Rubrika: 8</span>
+          <span class="dot"></span>
+          <span>📰 Stil: gazetë fizike</span>
+        </div>
+
+        <div class="quickActions">
+          <a class="chipLink" href="#politike">Shko te Politikë</a>
+          <a class="chipLink" href="#sport">Shko te Sport</a>
+          <a class="chipLink" href="#mot">Shko te Mot</a>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="box">
+          <h3>Editorial</h3>
+          <p>
+            Lajmi i mirë është i qartë, i thjeshtë dhe i verifikueshëm.
+            Lajmi i keq është se shumica lexojnë vetëm titujt.
+          </p>
+          <div class="sig">— Redaksia</div>
+        </div>
+
+        <div class="box">
+          <h3>Njoftim i shkurtër</h3>
+          <p>
+            Kjo faqe është template. Mund të shtosh ose heqësh artikuj,
+            pa prishur strukturën.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- POLITIKE -->
+    <section id="politike" class="section reveal">
+      <div class="section__title">
+        <h2>Politikë</h2><span class="rule"></span>
+      </div>
+
+      <div class="columns">
+        <article class="story">
+          <h3 class="story__title">Debate të forta për çështje të ditës</h3>
+          <p class="story__text">
+            Përmbledhje: kush, çfarë, kur, ku, pse. Shkurt, qartë, neutral.
+          </p>
+          <div class="story__meta">📍 Tiranë • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Vendime të reja dhe ndikimi te qytetarët</h3>
+          <p class="story__text">
+            Çfarë ndryshon, kur hyn në fuqi, dhe çfarë pritet më pas.
+          </p>
+          <div class="story__meta">🧾 Vendim • ⏱️ 3 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Intervista: zëra nga terreni</h3>
+          <p class="story__text">
+            1-2 citime të shkurtra ose ide kryesore nga opinione të ndryshme.
+          </p>
+          <div class="story__meta">🎙️ Intervistë • ⏱️ 2 min</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EKONOMI -->
+    <section id="ekonomi" class="section reveal">
+      <div class="section__title">
+        <h2>Ekonomi</h2><span class="rule"></span>
+      </div>
+
+      <div class="columns">
+        <article class="story">
+          <h3 class="story__title">Çmimet dhe tregu: lëvizjet e ditës</h3>
+          <p class="story__text">
+            Përshkruaj trendin: rritje/ulje dhe ndikimin në familje/biznese.
+          </p>
+          <div class="story__meta">📈 Treg • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Bizneset lokale: sfida dhe mundësi</h3>
+          <p class="story__text">
+            Një histori e shkurtër “nga terreni” si gazetë klasike.
+          </p>
+          <div class="story__meta">🏪 Biznes • ⏱️ 3 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Shpjegim: çfarë do të thotë inflacion</h3>
+          <p class="story__text">
+            Një paragraf edukues: pse rriten çmimet dhe si ndikon te buxheti.
+          </p>
+          <div class="story__meta">📚 Shpjegim • ⏱️ 2 min</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SPORT -->
+    <section id="sport" class="section reveal">
+      <div class="section__title">
+        <h2>Sport</h2><span class="rule"></span>
+      </div>
+
+      <div class="columns">
+        <article class="story">
+          <h3 class="story__title">Rezultatet kryesore të ditës</h3>
+          <p class="story__text">
+            Kush fitoi, çfarë ndodhi në ndeshje, momentet kyçe.
+          </p>
+          <div class="story__meta">⚽ Futboll • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Analizë: taktika që vendosi ndeshjen</h3>
+          <p class="story__text">
+            Një analizë e thjeshtë: formacioni, presioni, gabimet dhe vendimet.
+          </p>
+          <div class="story__meta">🧠 Analizë • ⏱️ 3 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Kalendari: çfarë vjen nesër</h3>
+          <p class="story__text">
+            Lista e eventeve: ndeshje, orare dhe çfarë pritet.
+          </p>
+          <div class="story__meta">📅 Orar • ⏱️ 1 min</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BOTE -->
+    <section id="bote" class="section reveal">
+      <div class="section__title">
+        <h2>Botë</h2><span class="rule"></span>
+      </div>
+
+      <div class="columns">
+        <article class="story">
+          <h3 class="story__title">Zhvillime ndërkombëtare të rëndësishme</h3>
+          <p class="story__text">
+            Përmbledhje neutrale: çfarë ndodhi dhe pse ka rëndësi.
+          </p>
+          <div class="story__meta">🌍 Ndërkombëtare • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Diplomaci dhe marrëveshje</h3>
+          <p class="story__text">
+            Një paragraf i qartë për zhvillimet e fundit.
+          </p>
+          <div class="story__meta">🤝 Diplomaci • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Shkurt: 3 lajme në një kolonë</h3>
+          <p class="story__text">
+            • Lajmi 1 (1 rresht)<br/>
+            • Lajmi 2 (1 rresht)<br/>
+            • Lajmi 3 (1 rresht)
+          </p>
+          <div class="story__meta">🧷 Shkurt • ⏱️ 1 min</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- KULTURE -->
+    <section id="kulture" class="section reveal">
+      <div class="section__title">
+        <h2>Kulturë</h2><span class="rule"></span>
+      </div>
+
+      <div class="columns">
+        <article class="story">
+          <h3 class="story__title">Evente kulturore të javës</h3>
+          <p class="story__text">
+            Koncerte, ekspozita, shfaqje. Përshkrim i shkurtër si në gazetë.
+          </p>
+          <div class="story__meta">🎭 Event • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Recensim: film ose libër</h3>
+          <p class="story__text">
+            3 fjali: çfarë është, çfarë bie në sy, kujt i rekomandohet.
+          </p>
+          <div class="story__meta">🎬 Recensim • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Opinion: kultura në kohë digjitale</h3>
+          <p class="story__text">
+            Një paragraf opinion, por i matur dhe i kuptueshëm.
+          </p>
+          <div class="story__meta">✍️ Opinion • ⏱️ 3 min</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEKNOLOGJI -->
+    <section id="teknologji" class="section reveal">
+      <div class="section__title">
+        <h2>Teknologji</h2><span class="rule"></span>
+      </div>
+
+      <div class="columns">
+        <article class="story">
+          <h3 class="story__title">Risi teknologjike që ndikojnë përditshmërinë</h3>
+          <p class="story__text">
+            Shkurt: çfarë është risi, pse ka rëndësi, kush e përdor.
+          </p>
+          <div class="story__meta">💡 Risi • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Siguria online: këshilla praktike</h3>
+          <p class="story__text">
+            Fjalëkalime të forta, 2FA, kujdes me linke dhe faqe të dyshimta.
+          </p>
+          <div class="story__meta">🔒 Siguri • ⏱️ 2 min</div>
+        </article>
+
+        <article class="story">
+          <h3 class="story__title">Shkurt: 5 aplikacione të dobishme</h3>
+          <p class="story__text">
+            1) ... 2) ... 3) ... 4) ... 5) ...
+          </p>
+          <div class="story__meta">📱 Lista • ⏱️ 1 min</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MOT -->
+    <section id="mot" class="section reveal">
+      <div class="section__title">
+        <h2>Mot</h2><span class="rule"></span>
+      </div>
+
+      <div class="weather">
+        <div class="weather__card">
+          <div class="weather__icon" id="weatherBig">☁️</div>
+          <div>
+            <div class="weather__city">Tiranë</div>
+            <div class="weather__desc" id="weatherDesc">Parashikim i thjeshtë i ditës</div>
+          </div>
+        </div>
+
+        <div class="weather__grid">
+          <div class="mini">
+            <div class="mini__day">Sot</div>
+            <div class="mini__temp" id="w1">—</div>
+          </div>
+          <div class="mini">
+            <div class="mini__day">Nesër</div>
+            <div class="mini__temp" id="w2">—</div>
+          </div>
+          <div class="mini">
+            <div class="mini__day">Pasnesër</div>
+            <div class="mini__temp" id="w3">—</div>
+          </div>
+        </div>
+      </div>
+      <p class="note">Shënim: Mot “demo” për projekt. Mund ta zëvendësosh me shifra reale.</p>
+    </section>
+
+    <!-- RRETH MEJE -->
+    <section id="rreth" class="section reveal">
+      <div class="section__title">
+        <h2>Rreth meje</h2><span class="rule"></span>
+      </div>
+
+      <div class="aboutBox">
+        <h3 class="aboutBox__title">Unë jam Mine Xhediku</h3>
+        <p class="aboutBox__meta">
+          Studente në <strong>Universitetin Bujqësor të Tiranës</strong> •
+          Dega: <strong>Menaxhim Sistemeve të Informacionit</strong>
+        </p>
+
+        <p class="aboutBox__text">
+          Jam e interesuar në mënyrën se si teknologjia dhe menaxhimi bashkëpunojnë
+          për të ndërtuar sisteme informacioni të sakta dhe të përdorshme.
+        </p>
+
+        <p class="aboutBox__text">
+          Gjatë studimeve fokusohem në organizimin e të dhënave, analizën e proceseve
+          dhe përdorimin praktik të sistemeve në institucione dhe biznese.
+        </p>
+
+        <p class="aboutBox__text">
+          Qëllimi im është të zhvilloj aftësi praktike për situata reale dhe të kontribuoj
+          në përmirësimin e menaxhimit të informacionit.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div><strong>Gazeta Ditore</strong> • © <span id="year">—</span></div>
+      <div class="footer__note">Stil gazetë letre • HTML/CSS/JS</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
